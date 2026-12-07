@@ -11,7 +11,6 @@
 ```
 .
 ├── _worker.js        # 核心 Worker（Pages 会自动接管请求）
-├── wrangler.toml     # 可选：用于 wrangler 部署到 Workers
 ├── CHANGELOG
 ├── LICENSE
 ├── .gitignore
